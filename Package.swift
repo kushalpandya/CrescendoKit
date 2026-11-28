@@ -38,14 +38,14 @@ import PackageDescription
 //      downloading. Until the first release populates the checksums, the
 //      placeholder values make local mode the automatic fallback.
 
-let crescendoURL = "https://github.com/kushalpandya/CrescendoKit/releases/download/v1.3.0/Crescendo.xcframework.zip"
-let crescendoChecksum = "9aad590cf51a8bc534949cd0f6d4b71b51b246355e53309511eb7751b07fbd63"
+let crescendoURL = "https://github.com/kushalpandya/CrescendoKit/releases/download/v1.3.1/Crescendo.xcframework.zip"
+let crescendoChecksum = "d3e3dd3ab747a59ea44e435ce5323b4042ba2e25d48d6f3ce33b011a601c06ec"
 
-let cffmpegURL = "https://github.com/kushalpandya/CrescendoKit/releases/download/v1.3.0/CFFmpeg.xcframework.zip"
+let cffmpegURL = "https://github.com/kushalpandya/CrescendoKit/releases/download/v1.3.1/CFFmpeg.xcframework.zip"
 let cffmpegChecksum = "cf22041b602c52a208a8c2f4d99799fab020989af20f32dc2220b92cd15d4943"
 
-let crescendoLiteURL = "https://github.com/kushalpandya/CrescendoKit/releases/download/v1.3.0/CrescendoLite.xcframework.zip"
-let crescendoLiteChecksum = "ffc5390ef95a8771391f002c333320cb679ac64a59cf86d3bf46082f92511e40"
+let crescendoLiteURL = "https://github.com/kushalpandya/CrescendoKit/releases/download/v1.3.1/CrescendoLite.xcframework.zip"
+let crescendoLiteChecksum = "fb56a85964e45a625b9ebcfd1674cbc173d7a35c12adfee3295322f878a92ef1"
 
 let placeholderChecksum = "0000000000000000000000000000000000000000000000000000000000000000"
 
