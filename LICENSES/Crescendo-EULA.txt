@@ -5,12 +5,18 @@ Copyright (c) 2026 Kushal Pandya. All rights reserved.
 This agreement governs the binary artifacts of the Crescendo audio engine
 distributed through the CrescendoKit package
 (https://github.com/kushalpandya/CrescendoKit), namely
-Crescendo.xcframework and Crescendo.doccarchive (the "Software").
+Crescendo.xcframework, CrescendoLite.xcframework and
+Crescendo.doccarchive (the "Software"). CrescendoLite is a build of the
+engine that does not include or link FFmpeg.
 
-"Petrichor" means the open source music player application published at
-https://github.com/kushalpandya/Petrichor, including modified versions of
-it built from that source code (for example forks and contribution
-branches).
+"Petrichor" means the open source music player application for macOS
+published at https://github.com/kushalpandya/Petrichor, including
+modified versions of it built from that source code (for example forks
+and contribution branches).
+
+"Author Applications" means applications published by the author,
+including the Petrichor app for iPhone and iPad, whether distributed
+free of charge or for a fee.
 
 1. LICENSE GRANT
 
@@ -21,11 +27,18 @@ non-transferable, royalty-free license to:
      develop Petrichor; and
 
   b. redistribute the Software, unmodified, solely as embedded within a
-     build of Petrichor that is distributed free of charge.
+     build of Petrichor that is distributed free of charge; and
+
+  c. use the Software as embedded in an Author Application you obtained
+     from the author or an authorized distributor (such as the App
+     Store), solely as part of that application.
 
 No other rights are granted. In particular, you may not use the Software
-in, or distribute it with, any application other than Petrichor. For any
-other use, contact the author for written permission.
+in, or distribute it with, any application other than Petrichor, except
+as described in 1(c). For any other use, contact the author for written
+permission. This agreement does not limit the author's own use or
+distribution of the Software, including in Author Applications, on any
+terms the author chooses.
 
 2. RESTRICTIONS
 
@@ -40,11 +53,12 @@ the licenses of those components require this to be permitted.
 
 3. OPEN SOURCE COMPONENTS
 
-The Software dynamically links against CFFmpeg.xcframework (FFmpeg,
-licensed under the GNU Lesser General Public License v2.1 or later), a
-separate work not covered by this agreement and governed solely by its
-own license, whose text ships inside that framework. The Software also
-incorporates, by static linking, the TagLib library
+Crescendo.xcframework dynamically links against CFFmpeg.xcframework
+(FFmpeg, licensed under the GNU Lesser General Public License v2.1 or
+later), a separate work not covered by this agreement and governed
+solely by its own license, whose text ships inside that framework.
+CrescendoLite.xcframework does not include or link FFmpeg. Both builds
+incorporate, by static linking, the TagLib library
 (https://taglib.org), used under the Mozilla Public License 1.1.
 TagLib-covered code is not covered by this agreement and remains
 governed solely by the MPL 1.1: this agreement grants no rights over
@@ -67,8 +81,8 @@ and interest in and to the Software.
 
 This license terminates automatically if you breach any of its terms.
 Upon termination you must stop using the Software and destroy all copies
-in your possession, except as embedded in builds of Petrichor you
-received in compliance with this agreement.
+in your possession, except as embedded in builds of Petrichor or Author
+Applications you received in compliance with this agreement.
 
 6. DISCLAIMER OF WARRANTY
 
